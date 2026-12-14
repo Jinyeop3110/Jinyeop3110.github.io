@@ -100,7 +100,7 @@ Project pages (standalone HTML) can be previewed directly in a browser or with `
 
 ## Publication Authorship
 
-When adding or editing publication authorship, use the CV in `Resume_Jinyeop_v2` as the source of truth:
+When adding or editing publication authorship, use the resumes in `Resume_Jinyeop_v3` (one-page) and the full CV repo `Curriculum_Vitae_Jinyeop` (v2) as the source of truth:
 
 - Denote only co-first authors with a superscript dagger marker, e.g. `Song, J.<sup>†</sup>` or `Doe, A.<sup>†</sup>`.
 - Do not add a marker when there is a single first author.

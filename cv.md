@@ -16,16 +16,16 @@ hide_description: true
 
 ---
 
-## Core AI Research
+## General AI
 
-*Focus: Multi-LLM Agent RL, LLM Agent Foundations, Tool-augmented Reasoning*
+*One page. Focus: LLM agents, RL post-training, scaling laws, evaluation.*
 
-[Download Core AI Resume (PDF)](/assets/pdf/Resume_coreAI.pdf)
+[Download General AI Resume (PDF)](/assets/pdf/Resume_GeneralAI.pdf)
 
 ---
 
 ## AI for Science
 
-*Focus: LLM-agent Systems for Science, Biological Foundation Models, Scientific Benchmarks*
+*One page. Focus: biological foundation models, LLM agents for science, virtual cell.*
 
 [Download AI for Science Resume (PDF)](/assets/pdf/Resume_AI4Science.pdf)

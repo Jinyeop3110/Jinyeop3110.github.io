@@ -21,7 +21,7 @@ permalink: /
   <img class="profile-photo" src="/assets/img/profile.jpg" alt="Jinyeop Song">
 </div>
 
-I am an AI Researcher at [Xaira Therapeutics](https://xaira.com/), working in [Bo Wang](https://wanglab.ai/)'s team on AI scientists (X-scientists) and virtual cell modeling. I received my PhD from the [MIT Physics Department](https://physics.mit.edu/), advised by [Prof. Jeff Gore](https://www.gorelab.org/) (successfully defended in August 2026). I am a former [MATS](https://www.matsprogram.org/) scholar and [MIT-IBM Watson AI Lab](https://mitibmwatsonailab.mit.edu/) research intern.
+I am an AI Researcher at [Xaira Therapeutics](https://xaira.com/), working in [Bo Wang](https://wanglab.ai/)'s team on AI scientists (X-scientists) and virtual cell modeling. I received my PhD from the [MIT Physics Department](https://physics.mit.edu/), advised by [Prof. Jeff Gore](https://www.gorelab.org/) (successfully defended in August 2026). I am a former [MATS](https://www.matsprogram.org/) scholar and [MIT–IBM Watson AI Lab](https://mitibmwatsonailab.mit.edu/) research intern. With two colleagues at Xaira, I placed 3rd of 805 teams in the Arc Institute [Virtual Cell Challenge 2026](https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up).
 
 I work on the Science of AI and AI for Science. My recent work studies neural scaling laws, in-context learning, and LLM agents, while also building foundation-model and agentic systems for biology.
 
@@ -40,7 +40,11 @@ I work on the Science of AI and AI for Science. My recent work studies neural sc
   </li>
   <li>
     <span class="pub-title">Efficient and Transferable Agentic Knowledge Graph RAG via Reinforcement Learning.</span>
-    <span class="pub-meta"><strong>Jinyeop Song</strong>, Song Wang, Julian Shun, Yada Zhu. Under review 2026 / <a href="/assets/pdf/KG_R1_2026.pdf">PDF</a></span>
+    <span class="pub-meta">J. Lin, S. Liu, <strong>Jinyeop Song</strong>, et al. NeurIPS 2026 / <a href="/assets/pdf/KG_R1_2026.pdf">PDF</a></span>
+  </li>
+  <li>
+    <span class="pub-title">Agentic Campaign Control for High-Throughput de novo Binder Design.</span>
+    <span class="pub-meta">M. Jeon, <strong>Jinyeop Song</strong>, J. Kim, E. D. Zhong. bioRxiv 2026</span>
   </li>
   <li>
     <span class="pub-title">Emergence and Effectiveness of Task Vectors in In-Context Learning: An Encoder Decoder Perspective.</span>
@@ -54,14 +58,18 @@ I work on the Science of AI and AI for Science. My recent work studies neural sc
     <span class="pub-title">MethylGPT: a foundation model for the DNA methylome.</span>
     <span class="pub-meta">Kejun Ying<sup>†</sup>, <strong>Jinyeop Song</strong><sup>†</sup>, Haotian Cui<sup>†</sup>, et al. bioRxiv 2024 / <a href="https://www.biorxiv.org/content/10.1101/2024.10.30.621013v2">Paper</a></span>
   </li>
+  <li>
+    <span class="pub-title">Interspecies Interactions Drive Community-Level Selection in Microbial Coalescence.</span>
+    <span class="pub-meta"><strong>Jinyeop Song</strong>, Jiliang Hu, Jeff Gore. Nature Ecology &amp; Evolution 2026 / <a href="https://www.biorxiv.org/content/10.64898/2026.02.11.704923v1">bioRxiv</a></span>
+  </li>
 </ul>
 
 ## Experience
 
 <ul class="plain-list">
   <li><strong>AI Researcher</strong>, Xaira Therapeutics — South San Francisco, CA (Aug 2026 – Present)</li>
-  <li><strong>Research Intern</strong>, IBM Research – Watson AI Lab — Cambridge, MA (2025)</li>
-  <li><strong>Research Fellow</strong>, Machine Learning Alignment and Theory Scholars (MATS) — Berkeley, CA (2025)</li>
+  <li><strong>Research Intern</strong>, MIT–IBM Watson AI Lab — Cambridge, MA (2025)</li>
+  <li><strong>Research Scholar</strong>, Machine Learning Alignment and Theory Scholars (MATS) — Berkeley, CA (2025)</li>
   <li><strong>Graduate Research Assistant</strong>, MIT (PI: Prof. Jeff Gore) — Cambridge, MA (2021 – 2026)</li>
   <li><strong>Research Intern</strong>, Samsung Electronics Research — Suwon, Korea (2020)</li>
   <li><strong>Research Intern</strong>, Harvard–MIT Health Sciences and Technology — Boston, MA (2019)</li>

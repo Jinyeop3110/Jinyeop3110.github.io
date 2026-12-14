@@ -25,11 +25,11 @@ title:                 Jinyeop Song
 # A short description (~150 chars) of the page used for the meta description tag.
 # Can use markdown, but no more than one paragraph (enforced by `>`)
 description:           >
-  PhD candidate at MIT researching the Science of AI (scaling laws, in-context learning, LLM agents)
-  and AI for Science (foundation models for biology).
+  AI Researcher at Xaira Therapeutics (MIT Physics PhD) working on the Science of AI (LLM agents,
+  scaling laws, in-context learning) and AI for Science (foundation models for biology, virtual cells).
 
 # A shorter description for the sidebar.
-tagline:               PhD student @ MIT Physics
+tagline:               AI Researcher @ Xaira Therapeutics
 
 # A list of keywords for your blog
 keywords:              [machine learning, AI, scaling laws, LLM, in-context learning, AI for Science]
@@ -67,7 +67,7 @@ menu:
 legal: []
 
 # This text will appear in a `<small>` tag in the footer of every page.
-copyright:             © 2025 Jinyeop Song. All rights reserved.
+copyright:             © 2026 Jinyeop Song. All rights reserved.
 
 # Format of the permalinks
 permalink:             /:categories/:year-:month-:day-:title/
