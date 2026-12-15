@@ -2,30 +2,22 @@
 layout: minimal
 title: CV
 description: >
-  My resumes tailored for different research directions.
+  My resumes tailored for different research directions, each in a one-page and a two-page version.
 hide_description: true
 ---
 
 # CV
 
-## Full CV
-
-*Complete academic CV: education, experience, all publications, awards, and teaching.*
-
-[Download Full CV (PDF)](/assets/pdf/Resume_full.pdf)
-
----
-
 ## General AI
 
-*One page. Focus: LLM agents, RL post-training, scaling laws, evaluation.*
+*Focus: LLM agents, agent evaluation, multi-turn RL.*
 
-[Download General AI Resume (PDF)](/assets/pdf/Resume_GeneralAI.pdf)
+[One page (PDF)](/assets/pdf/Resume_GeneralAI.pdf) · [Two pages with full publications (PDF)](/assets/pdf/Resume_GeneralAI_long.pdf)
 
 ---
 
 ## AI for Science
 
-*One page. Focus: biological foundation models, LLM agents for science, virtual cell.*
+*Focus: biological foundation models, LLM agents for science, virtual cell.*
 
-[Download AI for Science Resume (PDF)](/assets/pdf/Resume_AI4Science.pdf)
+[One page (PDF)](/assets/pdf/Resume_AI4Science.pdf) · [Two pages with full publications (PDF)](/assets/pdf/Resume_AI4Science_long.pdf)
