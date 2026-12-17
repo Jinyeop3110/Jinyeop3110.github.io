@@ -17,7 +17,7 @@ hide_description: true
   <div class="pub-details">
     <div class="pub-title">The Blessing of Dimensionality in LLM Fine-tuning: A Variance-Curvature Perspective</div>
     <div class="pub-authors">Qiyao Liang, <u>Jinyeop Song</u>, Yizhou Liu, Jeff Gore, Ila R. Fiete, Risto Miikkulainen, Xin Qiu</div>
-    <div class="pub-venue"><span class="venue-badge preprint">arXiv preprint (2026)</span></div>
+    <div class="pub-venue"><span class="venue-badge published">ICLR 2027</span></div>
     <div class="pub-abstract">We analyze why overparameterized LLMs fine-tune so well, revealing that high dimensionality reduces variance and smooths the loss landscape, creating a blessing rather than a curse.</div>
     <div class="pub-links">
       <a href="https://arxiv.org/abs/2602.00170" class="pub-btn">arXiv</a>
@@ -30,7 +30,7 @@ hide_description: true
   <div class="pub-details">
     <div class="pub-title">Agentic Campaign Control for High-Throughput de novo Binder Design</div>
     <div class="pub-authors">M. Jeon, <u>Jinyeop Song</u>, J. Kim, E. D. Zhong</div>
-    <div class="pub-venue"><span class="venue-badge preprint">bioRxiv (2026)</span></div>
+    <div class="pub-venue"><span class="venue-badge published">ICLR 2027</span></div>
     <div class="pub-abstract">An LLM-agent controller that orchestrates multiple generative protein-design models under a fixed GPU budget, yielding 2.4× more distinct binder hits than tree search or the best single generator across 7 targets.</div>
   </div>
 </div>

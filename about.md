@@ -36,7 +36,7 @@ I work on the Science of AI and AI for Science. My recent work studies neural sc
   </li>
   <li>
     <span class="pub-title">The Blessing of Dimensionality in LLM Fine-tuning: A Variance-Curvature Perspective.</span>
-    <span class="pub-meta">Qiyao Liang, <strong>Jinyeop Song</strong>, Yizhou Liu, Jeff Gore, Ila R. Fiete, Risto Miikkulainen, Xin Qiu. arXiv 2026 / <a href="https://arxiv.org/abs/2602.00170">Paper</a></span>
+    <span class="pub-meta">Qiyao Liang, <strong>Jinyeop Song</strong>, Yizhou Liu, Jeff Gore, Ila R. Fiete, Risto Miikkulainen, Xin Qiu. ICLR 2027 / <a href="https://arxiv.org/abs/2602.00170">Paper</a></span>
   </li>
   <li>
     <span class="pub-title">Efficient and Transferable Agentic Knowledge Graph RAG via Reinforcement Learning.</span>
@@ -44,7 +44,7 @@ I work on the Science of AI and AI for Science. My recent work studies neural sc
   </li>
   <li>
     <span class="pub-title">Agentic Campaign Control for High-Throughput de novo Binder Design.</span>
-    <span class="pub-meta">M. Jeon, <strong>Jinyeop Song</strong>, J. Kim, E. D. Zhong. bioRxiv 2026</span>
+    <span class="pub-meta">M. Jeon, <strong>Jinyeop Song</strong>, J. Kim, E. D. Zhong. ICLR 2027</span>
   </li>
   <li>
     <span class="pub-title">Emergence and Effectiveness of Task Vectors in In-Context Learning: An Encoder Decoder Perspective.</span>
