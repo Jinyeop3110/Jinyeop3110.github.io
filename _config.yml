@@ -57,6 +57,8 @@ menu:
     url:               /cv/
   - title:             Blog
     url:               /posts/
+  - title:             Research Overview
+    url:               /portfolio.html
   - title:             Protein LLM
     url:               /protein-llm.html
   - title:             Autoresearch De Novo

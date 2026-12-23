@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Overview - Jinyeop Song</title>
+  <meta name="description" content="A slide overview of my research: collective behavior in microbial systems, LLM foundations, and AI for biology.">
+  <link rel="stylesheet" href="/assets/css/portfolio-deck.css">
+</head>
+<body>
+
+<nav class="deckbar">
+  <a href="/" class="brand">Jinyeop Song</a>
+  <div class="tabs"></div>
+  <div class="tools">
+    <button class="tool" type="button" data-act="grid">Overview</button>
+    <button class="tool opt" type="button" data-act="full">Full screen</button>
+    <button class="tool opt" type="button" data-act="print">PDF</button>
+    <span class="count"></span>
+  </div>
+</nav>
+<div class="progress"></div>
+
+<div class="viewport">
+  <div class="stage">
+
+  <!-- ════════════════════ INTRO ════════════════════ -->
+
+  <section class="slide s-title on" id="title" data-section="Intro" data-pile="0">
+    <div class="eyebrow">Research Overview</div>
+    <h1>Collective behavior, language models, and agents for science</h1>
+    <p class="sub">I want to solve complex problems with multi-agent systems.</p>
+    <div class="pilebar"><i></i><i></i><i></i></div>
+    <div class="who">
+      Jinyeop Song &nbsp;<span>· AI Researcher, Xaira Therapeutics · Ph.D., MIT Physics (2026)</span>
+    </div>
+    <div class="hint">← → or space to move · G for the slide grid · F for full screen</div>
+  </section>
+
+  <section class="slide" id="thesis" data-section="Intro" data-pile="0">
+    <div class="kicker"><span>The through-line</span></div>
+    <div class="body">
+      <h2 style="font-size:44px;max-width:1000px">I want to solve complex problems with multi-agent systems.</h2>
+      <p style="max-width:960px;margin-bottom:18px">Three bodies of work, one habit of mind: take a system made of many interacting parts, find the control parameter that governs it, then build something that uses it.</p>
+      <div class="cards c3" style="flex:0 0 auto">
+        <div class="card" style="--pile: var(--pile-1)">
+          <div class="ct">Many species</div>
+          <div class="cd">In microbial communities, interaction strength decides whether the collective behaves as one object.</div>
+        </div>
+        <div class="card" style="--pile: var(--pile-2)">
+          <div class="ct">Many parameters, many turns</div>
+          <div class="cd">In language models, the same questions become scaling, emergent representations, and what an agent can do.</div>
+        </div>
+        <div class="card" style="--pile: var(--pile-3)">
+          <div class="ct">Many agents</div>
+          <div class="cd">In science, agents that allocate a real budget across real models run the campaign themselves.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" id="map" data-section="Intro" data-pile="0">
+    <div class="kicker"><span>Map of the talk</span><span class="sp"></span><span class="step">Click a column to jump</span></div>
+    <h2>Three lines of work, in the order I did them</h2>
+    <div class="map">
+      <a class="col" href="#pile1" style="--c: var(--pile-1)">
+        <div class="n">Pile 1 · 2021–2026</div>
+        <div class="t">Collective &amp; emergent behavior in microbial systems</div>
+        <div class="q">When two communities merge, what is the unit of selection — the species or the community?</div>
+        <div class="items"><b>Coalescence</b> (Nat Ecol Evol 2026)<br><b>Multiple attractors</b> (under review)</div>
+      </a>
+      <a class="col" href="#pile2" style="--c: var(--pile-2)">
+        <div class="n">Pile 2 · 2024–2026</div>
+        <div class="t">LLM foundations: scaling, RL, agents</div>
+        <div class="q">How do capabilities scale, how do task representations emerge, and what can an agent actually do?</div>
+        <div class="items"><b>Scaling laws</b> (TMLR 2024)<br><b>Task vectors in ICL</b> (ICML 2025 Spotlight)<br><b>KG-R1</b> (NeurIPS 2026) · <b>EELMA</b> (ICML 2026)</div>
+      </a>
+      <a class="col" href="#pile3" style="--c: var(--pile-3)">
+        <div class="n">Pile 3 · 2024–now</div>
+        <div class="t">Bio + AI</div>
+        <div class="q">Can foundation models and agents run the science, not just describe it?</div>
+        <div class="items"><b>MethylGPT</b> (bioRxiv 2024)<br><b>Virtual Cell Challenge 2026</b> (3rd / 805)<br><b>T-REX</b> (ICLR 2027)</div>
+      </a>
+    </div>
+    <div class="foot"><span class="cite">Resource competition links Pile 1 to Pile 2; agents under a fixed budget link Pile 2 to Pile 3.</span><span></span></div>
+  </section>
+
+  <!-- ════════════════════ BACKGROUND ════════════════════ -->
+
+  <section class="slide" id="trajectory" data-section="Background" data-pile="0">
+    <div class="kicker"><span>Background</span><span class="sp"></span><span class="step">1 of 2</span></div>
+    <h2>Trajectory</h2>
+    <div class="body">
+      <div class="timeline">
+        <div class="when">2014 – 2020</div>
+        <div class="what"><strong>KAIST</strong>, B.S. Physics (minor Mathematics), <em>summa cum laude</em><br><span class="small">Deep learning on biological imaging — label-free 3D microscopy, antibody biophysics.</span></div>
+
+        <div class="when">2020 – 2026</div>
+        <div class="what"><strong>MIT</strong>, Ph.D. in Physics and Statistics — advisor Jeff Gore; defended August 2026<br><span class="small">Experimental microbial ecology, and the science of scaling and in-context learning in LLMs.</span></div>
+
+        <div class="when">2025</div>
+        <div class="what"><strong>MATS</strong> Research Scholar · <strong>MIT–IBM Watson AI Lab</strong> Research Intern<br><span class="small">Agent evaluation (EELMA) and multi-turn RL for knowledge-graph agents (KG-R1).</span></div>
+
+        <div class="when">Aug 2026 – now</div>
+        <div class="what now"><strong>Xaira Therapeutics</strong>, AI Researcher — Bo Wang's team<br><span class="small">Biological foundation models and the agentic layer over them.</span></div>
+      </div>
+    </div>
+    <div class="foot"><span class="cite">Physics training, wet-lab experiments, and machine learning — in that order.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="earlier-work" data-section="Background" data-pile="0">
+    <div class="kicker"><span>Background</span><span class="sp"></span><span class="step">2 of 2</span></div>
+    <h2>Before the Ph.D.: machine learning on real biological measurements</h2>
+    <p class="small" style="margin-bottom:18px">Not a research pile of its own, but the reason I am comfortable with messy experimental data.</p>
+    <div class="cards c3">
+      <div class="card minor">
+        <div class="tags"><span class="chip venue">eLife 2020</span><span class="chip role">Co-first †</span></div>
+        <div class="ct">3D tracking of CAR-T immunological synapses</div>
+        <div class="cd">Deep learning on label-free tomography to track and quantify immune-cell contacts in 3D.</div>
+        <div class="cm">Lee, Lee, Song et al.</div>
+      </div>
+      <div class="card minor">
+        <div class="tags"><span class="chip venue">eLife 2023</span><span class="chip role">Co-first †</span></div>
+        <div class="ct">Antibody catenation raises binding avidity</div>
+        <div class="cd">Noncovalent antibody chains on a target surface greatly increase antigen-binding avidity.</div>
+        <div class="cm">Song, Jeong, Kim et al.</div>
+      </div>
+      <div class="card minor">
+        <div class="tags"><span class="chip venue">Light Sci Appl 2022</span><span class="chip role">Co-author</span></div>
+        <div class="ct">Rapid bacterial species identification</div>
+        <div class="cd">3D quantitative phase imaging plus a neural network identifies pathogens from a minute sample.</div>
+        <div class="cm">Kim, Ahn, Kang et al.</div>
+      </div>
+    </div>
+    <div class="foot"><span class="cite">† denotes co-first authorship.</span><span></span></div>
+  </section>
+
+  <!-- ════════════════════ PILE 1 — MICROBIAL ════════════════════ -->
+
+  <section class="slide s-pile" id="pile1" data-section="Microbial" data-pile="1">
+    <div class="pile-no">Pile 1 · Collective &amp; emergent behavior in experimental microbial systems</div>
+    <h2>One knob — interaction strength — decides when a community becomes a collective</h2>
+    <p class="question">Ecology has argued for a century whether a community is a superorganism or just a list of species that happen to co-occur. With bacterial microcosms you can settle it experimentally, because nutrients tune how strongly species interact.</p>
+    <div class="cards c2">
+      <a class="card" href="#coal-1">
+        <div class="tags"><span class="chip focus">Focus</span><span class="chip venue">Nature Ecol Evol 2026</span><span class="chip role">First author</span></div>
+        <div class="ct">Community coalescence</div>
+        <div class="cd">Merge two communities and ask who is selected. Strong interactions make one parent win as a whole unit.</div>
+        <div class="thumb"><img src="/assets/img/portfolio/coalescence/fig4_cd.png" alt=""></div>
+        <div class="cm">Song, Hu, Gore · 54 isolates, 83 pairwise merges, 16S</div>
+      </a>
+      <a class="card" href="#attr-1">
+        <div class="tags"><span class="chip venue">Under review</span><span class="chip role">Co-author</span></div>
+        <div class="ct">Multiple attractors in microcosms</div>
+        <div class="cd">Perturb the initial condition instead. Strong interactions turn one global equilibrium into several.</div>
+        <div class="thumb"><img src="/assets/img/portfolio/microcosm-attractors/fig3_b.png" alt=""></div>
+        <div class="cm">Hu<sup>†</sup>, He<sup>†</sup>, Barbier, Song, Bunin, Gore · my role: theory &amp; experiments</div>
+      </a>
+    </div>
+    <div class="takeaway">Same platform, two perturbations: merge the community, or change where it starts. Both cross over at the same control parameter.</div>
+    <div class="foot"><span class="cite">Shared platform: 54-isolate library · daily growth–dilution cycles · 16S sequencing · generalized Lotka–Volterra theory.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="coal-1" data-section="Microbial" data-pile="1">
+    <div class="kicker"><span>Coalescence · 1 of 3</span><span class="sp"></span><span class="chip venue">Nature Ecol Evol 2026</span><span class="chip role">First author</span></div>
+    <div class="rows">
+      <div class="lead">
+        <h2>When two communities merge, is the unit of selection the species or the community?</h2>
+        <ul>
+          <li>Coalescence happens constantly in nature — soil mixing, fecal microbiota transplants — but the outcome has no agreed theory.</li>
+          <li>54 bacterial isolates → 30 parental communities (initial richness 6, 12, 24) → 7 daily growth–dilution cycles → <strong>83 pairwise 50:50 merges</strong>, read out by 16S.</li>
+          <li>Each outcome lands on a two-axis similarity map: <strong>Dominance</strong> (one parent wins), <strong>Mixture</strong>, or <strong>Restructuring</strong>.</li>
+        </ul>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/coalescence/fig1_ab.png" alt="Coalescence design and the Dominance / Mixture / Restructuring similarity map"></div>
+        <figcaption>Fig. 1a–b. Two parental communities merge; the similarity of the outcome to each parent classifies it as D, M, or R.</figcaption>
+      </figure>
+      <div class="takeaway">In the base medium most merges were <strong>Dominance</strong> (54 of 83, 65%), not blending — the community, not the species, looked like the unit being selected.</div>
+    </div>
+    <div class="foot"><span class="cite">Song, Hu &amp; Gore, <em>Nature Ecology &amp; Evolution</em> (2026). Restructuring 26 (31%), Mixture 3 (4%).</span><span></span></div>
+  </section>
+
+  <section class="slide" id="coal-2" data-section="Microbial" data-pile="1">
+    <div class="kicker"><span>Coalescence · 2 of 3</span><span class="sp"></span><span class="chip venue">Nature Ecol Evol 2026</span><span class="chip role">First author</span></div>
+    <div class="rows">
+      <div class="lead">
+        <h2>Interaction strength is the control parameter: theory predicts it, nutrients confirm it</h2>
+        <ul>
+          <li><strong>Theory.</strong> Generalized Lotka–Volterra with random competition (α<sub>ij</sub> ~ U(0, 2μ)), 1,200 simulated merges per μ: Mixture dominates when interactions are weak, Dominance when they are strong.</li>
+          <li><strong>Experiment.</strong> Glucose and urea tune interaction strength. Failed invasions rise 2 ± 1% → 33 ± 4% → 48 ± 4% across the three media.</li>
+          <li>Dominance climbs 39% → 65% → 76% while Mixture collapses 53% → 4% → 6% (n = 90 / 83 / 90; trend p &lt; 0.001).</li>
+        </ul>
+      </div>
+      <div class="fig-pair" style="--split: 2fr 5fr">
+        <figure class="fig">
+          <div class="frame"><img src="/assets/img/portfolio/coalescence/fig3_b.png" alt="Simulated outcome fractions versus interaction strength"></div>
+          <figcaption>Fig. 3b. Theory: outcome fractions vs. μ.</figcaption>
+        </figure>
+        <figure class="fig">
+          <div class="frame"><img src="/assets/img/portfolio/coalescence/fig4_cd.png" alt="Measured outcome fractions shifting from Mixture to Dominance as nutrients increase interaction strength"></div>
+          <figcaption>Fig. 4c–d. Experiment: the same ordering across low-nutrient, base and high-nutrient media.</figcaption>
+        </figure>
+      </div>
+      <div class="takeaway">A single physical knob moves the system between "species blend" and "one community wins" — and it moves theory and experiment the same way.</div>
+    </div>
+    <div class="foot"><span class="cite">Simulations shown at μ = 0.3 / 0.6 / 0.8; the three media calibrate to μ ≈ 0.5 / 0.7 / 0.9 — the trend matches, the axes are not identical.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="coal-3" data-section="Microbial" data-pile="1">
+    <div class="kicker"><span>Coalescence · 3 of 3</span><span class="sp"></span><span class="chip venue">Nature Ecol Evol 2026</span><span class="chip role">First author</span></div>
+    <div class="cols wide-fig">
+      <div class="stack">
+        <h2 style="font-size:31px">Why communities win as units — and when the winner stops being predictable</h2>
+        <ul>
+          <li>Assembly filters out strong competitors, so survivors of one parent interact <em>weakly</em> and share a fate (p &lt; 0.001): same-parent species co-survive, cross-parent pairs anti-correlate.</li>
+          <li>How well the dominant species predicts the winner splits into three regimes: R² = <strong>0.00</strong> (weak), <strong>0.11</strong> (emergent), <strong>0.49</strong> (top-down).</li>
+          <li>The top-down mechanism is pH: the acidic parent wins 56% of acidic-vs-alkaline merges in base medium (n = 41), but 91% in high nutrient (n = 32).</li>
+        </ul>
+        <div class="takeaway">Communities act as units only in a window of interaction strength — which reconciles a literature full of opposite answers.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/coalescence/fig5_c.png" alt="Three scatter plots showing how well dominant-species competition predicts the coalescence winner in each medium"></div>
+        <figcaption>Fig. 5c. Predicting the winner from the dominant species alone: impossible at weak interaction, partial in the emergent regime, good when one species sets the chemistry.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Song, Hu &amp; Gore, <em>Nature Ecology &amp; Evolution</em> (2026).</span><span></span></div>
+  </section>
+
+  <section class="slide" id="attr-1" data-section="Microbial" data-pile="1">
+    <div class="kicker"><span>Multiple attractors · 1 of 3</span><span class="sp"></span><span class="chip venue">Under review</span><span class="chip role">Co-author</span></div>
+    <div class="cols">
+      <div class="stack">
+        <h2 style="font-size:31px">Does the same community always end up in the same state?</h2>
+        <ul>
+          <li>Theory of complex ecosystems predicts that a single globally stable equilibrium is lost as the species pool and interaction strength grow — but it had never been tested directly, because experiments start from one initial condition.</li>
+          <li>Design: ~100 communities (pool size 6, 12, 24), each started from <strong>8 different inoculations</strong>, every one 99% dominated by a different species, then 7 daily cycles with dispersal.</li>
+          <li class="small">My role: theory and experiments.</li>
+        </ul>
+        <div class="takeaway">If the ending depends on the beginning, "the community" is not one object but several.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/microcosm-attractors/fig1_c.png" alt="Experimental workflow: 54 isolates assembled into communities, each started from eight different initial species abundances"></div>
+        <figcaption>Fig. 1c. One community, eight starting points: each inoculum is 99% dominated by a different species, then seven daily growth–dilution cycles with dispersal.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Hu<sup>†</sup>, He<sup>†</sup>, Barbier, Song, Bunin &amp; Gore. Under review. <sup>†</sup> equal contribution.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="attr-2" data-section="Microbial" data-pile="1">
+    <div class="kicker"><span>Multiple attractors · 2 of 3</span><span class="sp"></span><span class="chip venue">Under review</span><span class="chip role">Co-author</span></div>
+    <div class="cols">
+      <div class="stack">
+        <h2 style="font-size:31px">Strong interactions turn one global equilibrium into several</h2>
+        <ul>
+          <li>All <strong>nine</strong> communities tested in both conditions converged to a single stable state in low nutrient, and to multiple stable states in high nutrient.</li>
+          <li>Community I splits 4 / 4 between a <em>Raoultella</em>-dominated and a <em>Leuconostoc</em>-dominated state — same species pool, same medium, different history.</li>
+          <li>Across 75 further high-nutrient communities, nearly half of the stable ones were multistable, with one to three distinct states.</li>
+        </ul>
+        <div class="takeaway">Multistability is not an exception in these ecosystems; at strong interaction it is the common case.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/microcosm-attractors/fig1_def.png" alt="Three communities started from eight initial conditions, converging to one state in low nutrient and several in high nutrient"></div>
+        <figcaption>Fig. 1d–f. Same pool, same medium, different history: one endpoint under weak interaction, several under strong.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Hu<sup>†</sup>, He<sup>†</sup>, Barbier, Song, Bunin &amp; Gore. Under review.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="attr-3" data-section="Microbial" data-pile="1">
+    <div class="kicker"><span>Multiple attractors · 3 of 3</span><span class="sp"></span><span class="chip venue">Under review</span><span class="chip role">Co-author</span></div>
+    <div class="rows">
+      <div class="lead">
+        <h2>A phase diagram for community dynamics — and a switch that only exists at the community level</h2>
+        <ul>
+          <li>Generalized Lotka–Volterra gives a phase diagram in (pool size, interaction strength): global stability → multistability, fluctuation, or both, separated by an analytical boundary.</li>
+          <li>Communities are bimodal in a way their member isolates are not: pH and biomass correlate at <strong>0.93</strong> across communities versus <strong>0.33</strong> across isolates. A strong pH buffer collapses the two regimes into one.</li>
+          <li>The same pH axis drives the top-down regime in the coalescence experiments — one mechanism, two phenomena.</li>
+        </ul>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/microcosm-attractors/fig3_b.png" alt="Phase diagram over species pool size and interaction strength showing global stability, multistability and fluctuation"></div>
+        <figcaption>Fig. 3b. Phase diagram over pool size and interaction strength, with the analytical stability boundary overlaid.</figcaption>
+      </figure>
+      <div class="takeaway">The behavior that matters — bistable acidic and alkaline regimes — is a property of the collective, absent from every species alone.</div>
+    </div>
+    <div class="foot"><span class="cite">Hu<sup>†</sup>, He<sup>†</sup>, Barbier, Song, Bunin &amp; Gore. Under review.</span><span></span></div>
+  </section>
+
+  <!-- ════════════════════ PILE 2 — LLM FOUNDATIONS ════════════════════ -->
+
+  <section class="slide s-pile" id="pile2" data-section="LLM" data-pile="2">
+    <div class="pile-no">Pile 2 · LLM foundations: scaling, RL, agents</div>
+    <h2>Treat a language model as a system to be measured</h2>
+    <p class="question">Four questions in sequence: how does loss scale with compute, how does a model come to represent a task, what does RL turn a small model into, and how do you say what an agent can do without writing the goals yourself?</p>
+    <div class="cards c4">
+      <a class="card" href="#scale-1">
+        <div class="tags"><span class="chip focus">Focus</span><span class="chip venue">TMLR 2024</span></div>
+        <div class="ct">Scale</div>
+        <div class="cd">Why two landmark scaling studies disagreed about how to spend compute.</div>
+        <div class="thumb"><img src="/assets/img/portfolio/scaling-reconcile/fig3.png" alt=""></div>
+        <div class="cm">Pearce &amp; Song · second of two authors</div>
+      </a>
+      <a class="card" href="#icl-1">
+        <div class="tags"><span class="chip venue">ICML 2025 Spotlight</span></div>
+        <div class="ct">Represent</div>
+        <div class="cd">How task encoding and decoding emerge together inside a transformer.</div>
+        <div class="thumb"><img src="/assets/img/portfolio/task-vectors-icl/fig2.png" alt=""></div>
+        <div class="cm">Han<sup>†</sup>, Song<sup>†</sup>, Gore, Agrawal</div>
+      </a>
+      <a class="card" href="#kgr1-1">
+        <div class="tags"><span class="chip venue">NeurIPS 2026</span></div>
+        <div class="ct">Act</div>
+        <div class="cd">Multi-turn RL turns one 3B model into a knowledge-graph agent.</div>
+        <div class="thumb"><img src="/assets/img/portfolio/kg-r1/fig2.png" alt=""></div>
+        <div class="cm">Lin, Liu, Song, et al. · original first-author contributor</div>
+      </a>
+      <a class="card" href="#eelma-1">
+        <div class="tags"><span class="chip focus">Focus</span><span class="chip venue">ICML 2026</span></div>
+        <div class="ct">Evaluate</div>
+        <div class="cd">Empowerment measures agent capability without hand-written goals.</div>
+        <div class="thumb"><img src="/assets/img/portfolio/eelma/fig1.png" alt=""></div>
+        <div class="cm">Song, Gore, Kleiman-Weiner · first author</div>
+      </a>
+    </div>
+    <p class="also"><strong>Also in this line:</strong> <em>A Resource Model for Neural Scaling Laws</em> (Song<sup>†</sup>, Liu<sup>†</sup>, Tegmark, Gore — ICLR 2024 BGPT Workshop), which models scaling as resource competition and is the direct bridge from Pile 1 · <em>The Blessing of Dimensionality in LLM Fine-tuning</em> (Liang, Song, et al. — ICLR 2027).</p>
+    <div class="foot"><span class="cite"><sup>†</sup> denotes co-first authorship.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="scale-1" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>Scaling laws · 1 of 3</span><span class="sp"></span><span class="chip venue">TMLR 2024</span><span class="chip role">Second of two authors</span></div>
+    <div class="cols">
+      <div class="stack">
+        <h2 style="font-size:31px">Two landmark studies disagreed on how to spend compute</h2>
+        <ul>
+          <li>Kaplan et al. (2020) found optimal model size grows as <strong>N<sub>opt</sub> ∝ C<sup>0.73</sup></strong> — spend on parameters. Chinchilla (2022) found <strong>C<sup>0.50</sup></strong> — spend on data. The gap changed what labs trained.</li>
+          <li>The usual explanations — a different optimiser schedule, a different dataset — do not close it.</li>
+          <li>Our candidate: the two papers <em>counted parameters differently</em>. Kaplan excluded embeddings; at small scale that is most of the model.</li>
+        </ul>
+        <div class="takeaway">A disagreement about nature turned out to be a disagreement about bookkeeping.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/scaling-reconcile/fig2.png" alt="Total versus non-embedding parameter counts diverging at small model sizes"></div>
+        <figcaption>Fig. 2. Total and non-embedding parameter counts diverge below roughly 200M parameters — the regime Kaplan's sweep lived in.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Pearce &amp; Song, <em>TMLR</em> (2024). arXiv:2406.12907.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="scale-2" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>Scaling laws · 2 of 3</span><span class="sp"></span><span class="chip venue">TMLR 2024</span><span class="chip role">Second of two authors</span></div>
+    <div class="rows">
+      <div class="lead">
+        <h2>Same data, different bookkeeping: the two exponents come from one loss model</h2>
+        <ul>
+          <li>Take Chinchilla's fitted loss model and re-run the analysis under Kaplan's conditions — non-embedding parameters, models of 1k–1.5B.</li>
+          <li>Counting <strong>total</strong> parameters gives 0.46–0.51; counting <strong>non-embedding</strong> parameters at small scale gives a local slope of <strong>0.74–0.78</strong>, which brackets Kaplan's 0.73.</li>
+          <li>We then trained our own models (0.8M–4.6M parameters, BookCorpus): N<sub>T</sub> ∝ C<sub>T</sub><sup>0.49</sup> and N<sub>E</sub> ∝ C<sub>E</sub><sup>0.74</sup> — both laws, in one sweep.</li>
+        </ul>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/scaling-reconcile/fig1.png" alt="Overview of how one loss model reproduces both the Kaplan and Chinchilla exponents"></div>
+        <figcaption>Fig. 1. One loss model, two analyses: the branch counting non-embedding parameters reproduces Kaplan's exponent, the branch counting total parameters reproduces Chinchilla's.</figcaption>
+      </figure>
+      <div class="takeaway">Neither study was wrong. They measured the same surface with two different rulers.</div>
+    </div>
+    <div class="foot"><span class="cite">Pearce &amp; Song, <em>TMLR</em> (2024).</span><span></span></div>
+  </section>
+
+  <section class="slide" id="scale-3" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>Scaling laws · 3 of 3</span><span class="sp"></span><span class="chip venue">TMLR 2024</span><span class="chip role">Second of two authors</span></div>
+    <div class="cols">
+      <div class="stack">
+        <h2 style="font-size:31px">The "law" was a local slope, not a constant of nature</h2>
+        <ul>
+          <li>The non-embedding exponent drifts with scale and only settles to Chinchilla's value once models are large enough for embeddings to stop dominating.</li>
+          <li>The optimiser schedule matters far less than the parameter definition (0.46 → 0.49).</li>
+          <li>Practical recommendation: report total parameters and total compute, and fit the loss–compute relation with an offset.</li>
+        </ul>
+        <div class="callout-note small" style="border-left:3px solid var(--pile);padding:8px 0 8px 16px;margin-top:4px">
+          Related, from the ecology side: <strong>A Resource Model for Neural Scaling Laws</strong> treats neurons as resources and subtasks as consumers, predicting ℓ ∝ N<sub>p</sub><sup>−1/3</sup> against Chinchilla's measured −0.34.
+          <br><span style="color:var(--faint)">Song<sup>†</sup>, Liu<sup>†</sup>, Tegmark &amp; Gore — ICLR 2024 BGPT Workshop (co-first author).</span>
+        </div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/scaling-reconcile/fig3.png" alt="The local scaling exponent sweeping from about 0.78 down to about 0.51 as model size grows"></div>
+        <figcaption>Fig. 3. The local exponent is not fixed: it sweeps from ≈0.78 at small scale down to ≈0.51 asymptotically.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Pearce &amp; Song, <em>TMLR</em> (2024) · Song<sup>†</sup>, Liu<sup>†</sup>, Tegmark &amp; Gore, ICLR 2024 BGPT Workshop, arXiv:2402.05164.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="icl-1" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>Task vectors in ICL · 1 of 3</span><span class="sp"></span><span class="chip venue">ICML 2025 Spotlight</span><span class="chip role">Co-first author †</span></div>
+    <div class="rows">
+      <div class="lead">
+        <h2>How does a transformer come to represent "the task" — and why does in-context learning work on some tasks and not others?</h2>
+        <ul>
+          <li>Our framing: the model <strong>encodes</strong> the latent task from the examples, then <strong>decodes</strong> it with a task-specific algorithm. Task vectors are what encoding leaves behind.</li>
+          <li>Controlled setting: a small transformer trained on a mixture of sparse linear regression tasks, where the ground-truth task is known.</li>
+          <li>Then the same probes on pretrained models — Llama-3.1 8B/70B, Gemma-2 2B/9B/27B, and OLMo-7B training checkpoints.</li>
+        </ul>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/task-vectors-icl/fig1.png" alt="Encoder-decoder view of in-context learning: examples encode a task representation that a decoder then applies"></div>
+        <figcaption>Fig. 1. The encoder–decoder view: in-context examples are compressed into a task representation, which a task-specific decoder then applies.</figcaption>
+      </figure>
+      <div class="takeaway">If encoding and decoding are separable, each should be measurable — and failures should be attributable to one of them.</div>
+    </div>
+    <div class="foot"><span class="cite">Han<sup>†</sup>, Song<sup>†</sup>, Gore &amp; Agrawal, ICML 2025 (Spotlight). arXiv:2412.12276. <sup>†</sup> co-first authors.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="icl-2" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>Task vectors in ICL · 2 of 3</span><span class="sp"></span><span class="chip venue">ICML 2025 Spotlight</span><span class="chip role">Co-first author †</span></div>
+    <div class="cols">
+      <div class="stack">
+        <h2 style="font-size:31px">Task encoding and decoding emerge together during training</h2>
+        <ul>
+          <li>Training loss falls in phases, not smoothly. Each drop coincides with one task's representation separating out in the model's activation space.</li>
+          <li>At the same moment, the model switches from a generic fallback to the task-specific algorithm — the two halves appear as one event.</li>
+          <li>Activation patching supports a causal link rather than a correlation.</li>
+        </ul>
+        <div class="takeaway">Emergence here is not mysterious: it is the moment a task becomes separable in representation space.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/task-vectors-icl/fig2.png" alt="Loss curve with UMAP projections showing task representations separating as each loss drop occurs"></div>
+        <figcaption>Fig. 2. Per-task loss with representation projections at three points: clusters separate exactly where the loss steps down.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Han<sup>†</sup>, Song<sup>†</sup>, Gore &amp; Agrawal, ICML 2025 (Spotlight).</span><span></span></div>
+  </section>
+
+  <section class="slide" id="icl-3" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>Task vectors in ICL · 3 of 3</span><span class="sp"></span><span class="chip venue">ICML 2025 Spotlight</span><span class="chip role">Co-first author †</span></div>
+    <div class="cols wide-fig">
+      <div class="stack">
+        <h2 style="font-size:31px">How decodable the task is predicts in-context accuracy in real LLMs</h2>
+        <ul>
+          <li>We define a <strong>Task Decodability</strong> score and measure it in Llama-3.1-8B: it explains in-context accuracy with R² = <strong>0.781</strong> on part-of-speech tagging and <strong>0.528</strong> on bitwise arithmetic.</li>
+          <li>Across OLMo-7B pretraining checkpoints, decodability and accuracy rise together.</li>
+          <li>Fine-tuning earlier layers — where encoding happens — improves in-context learning more than fine-tuning later ones.</li>
+        </ul>
+        <div class="takeaway">A diagnostic, not just an explanation: you can measure whether a model has the task before asking whether it can do it.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/task-vectors-icl/fig4.png" alt="Scatter of task decodability against in-context learning accuracy"></div>
+        <figcaption>Fig. 4. Task decodability vs. in-context accuracy across tasks.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Han<sup>†</sup>, Song<sup>†</sup>, Gore &amp; Agrawal, ICML 2025 (Spotlight).</span><span></span></div>
+  </section>
+
+  <section class="slide" id="kgr1-1" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>KG-R1 · 1 of 3</span><span class="sp"></span><span class="chip venue">NeurIPS 2026</span><span class="chip role">Co-author</span></div>
+    <div class="rows">
+      <div class="lead">
+        <h2>Knowledge-graph RAG had become a stack of LLM modules — expensive, and tied to one graph schema</h2>
+        <ul>
+          <li>Prior systems chain separate retrieval, reasoning, review and response modules, each a call to a large model.</li>
+          <li>Every module is written against a particular knowledge graph's schema, so moving to a new graph means rewriting the pipeline.</li>
+          <li>KG-R1 replaces the stack with <strong>one agent</strong> and a KG retrieval server as its environment, trained end to end with reinforcement learning.</li>
+        </ul>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/kg-r1/fig1.png" alt="Comparison of multi-module knowledge-graph RAG pipelines against the single-agent KG-R1 design"></div>
+        <figcaption>Fig. 1. Multi-module pipelines (left) against a single RL-trained agent interacting with a retrieval server (right).</figcaption>
+      </figure>
+      <div class="takeaway">The question is whether one small trained agent can replace several large prompted ones.</div>
+    </div>
+    <div class="foot"><span class="cite">Lin, Liu, Song, et al., NeurIPS 2026. Original first-author contributor.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="kgr1-2" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>KG-R1 · 2 of 3</span><span class="sp"></span><span class="chip venue">NeurIPS 2026</span><span class="chip role">Co-author</span></div>
+    <div class="cols wide-fig">
+      <div class="stack">
+        <h2 style="font-size:31px">One 3B model learns multi-turn retrieval with four schema-agnostic actions</h2>
+        <ul>
+          <li>Each turn is a <code>&lt;think&gt;</code> step followed by a <code>&lt;kg-query&gt;</code>; the server answers with <code>&lt;information&gt;</code>. Up to five turns per question.</li>
+          <li>The action set is just four one-hop primitives — get head/tail relations, get head/tail entities — so nothing in the policy encodes a particular schema.</li>
+          <li>Trained with turn-level and outcome-level rewards on Qwen2.5-3B.</li>
+        </ul>
+        <div class="takeaway">Keeping the action space schema-free is what later makes transfer possible at all.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/kg-r1/fig3.png" alt="The KG-R1 framework with an example multi-turn retrieval trajectory"></div>
+        <figcaption>Fig. 3. The framework, with one worked multi-turn trajectory.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Lin, Liu, Song, et al., NeurIPS 2026. Original first-author contributor.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="kgr1-3" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>KG-R1 · 3 of 3</span><span class="sp"></span><span class="chip venue">NeurIPS 2026</span><span class="chip role">Co-author</span></div>
+    <div class="cols even">
+      <div class="stack">
+        <h2 style="font-size:31px">It matches far larger multi-module systems, and transfers to new graphs without retraining</h2>
+        <table class="tbl">
+          <tr><th>Qwen2.5-3B agent</th><th>F1</th><th>Hit@1</th></tr>
+          <tr><td>WebQSP</td><td class="num">77.5</td><td class="num">84.7</td></tr>
+          <tr><td>CWQ</td><td class="num">70.9</td><td class="num">73.8</td></tr>
+          <tr><td>Five unseen KGQA sets <span class="small">(trained on WebQSP)</span></td><td class="num">64.0</td><td class="num">68.3</td></tr>
+          <tr><td>Same, base model without training</td><td class="num">19.4</td><td class="num">19.8</td></tr>
+        </table>
+        <div class="takeaway">As cheap as the cheapest non-agentic baseline and about half the cost of the agentic ones — 302 generated tokens per WebQSP query against 529 and 617.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/kg-r1/fig2.png" alt="Generation cost and transfer accuracy of KG-R1 against baseline systems"></div>
+        <figcaption>Fig. 2. Generation cost and cross-graph transfer against baselines.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Lin, Liu, Song, et al., NeurIPS 2026. Original first-author contributor.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="eelma-1" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>EELMA · 1 of 3</span><span class="sp"></span><span class="chip venue">ICML 2026</span><span class="chip role">First author</span></div>
+    <div class="cols">
+      <div class="stack">
+        <h2 style="font-size:31px">Agent benchmarks need hand-written goals. Empowerment does not.</h2>
+        <ul>
+          <li>Every goal you write by hand is labour, and it is blind to whatever the agent does outside the goals you thought of.</li>
+          <li><strong>Empowerment</strong> — the mutual information between an agent's actions and its future states — asks instead how much the agent can influence its world.</li>
+          <li>The hypothesis: empowerment is a usable proxy for general agentic capability, estimable from interaction logs alone.</li>
+        </ul>
+        <div class="takeaway">A capability signal that needs no task reward is also an oversight signal.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/eelma/fig1.png" alt="A low-empowerment agent looping in place versus a high-empowerment agent reaching diverse states"></div>
+        <figcaption>Fig. 1. Low empowerment: the agent loops. High empowerment: its actions reach many distinct future states.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Song, Gore &amp; Kleiman-Weiner, ICML 2026. arXiv:2509.22504.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="eelma-2" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>EELMA · 2 of 3</span><span class="sp"></span><span class="chip venue">ICML 2026</span><span class="chip role">First author</span></div>
+    <div class="cols wide-fig">
+      <div class="stack">
+        <h2 style="font-size:31px">Estimate it from raw text — then check it where the true answer is known</h2>
+        <ul>
+          <li>Method: embed multi-turn text trajectories with a frozen encoder plus LoRA, then estimate mutual information with an InfoNCE objective.</li>
+          <li>In Gridworld and Tower of Hanoi, where empowerment can be computed directly, the estimator tracks it at Spearman <strong>0.80–0.94</strong>.</li>
+          <li>Actions that are actually valid carry more empowerment than invalid ones (p &lt; 0.001) — the estimate responds to real affordances.</li>
+        </ul>
+        <div class="takeaway">Validate against a known answer first; only then make claims about environments where there is none.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/eelma/fig3.png" alt="Estimated empowerment heatmaps alongside a scatter against directly computed empowerment"></div>
+        <figcaption>Fig. 3. Estimated versus directly computed empowerment in the controlled environments.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Song, Gore &amp; Kleiman-Weiner, ICML 2026.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="eelma-3" data-section="LLM" data-pile="2">
+    <div class="kicker"><span>EELMA · 3 of 3</span><span class="sp"></span><span class="chip venue">ICML 2026</span><span class="chip role">First author</span></div>
+    <div class="rows">
+      <div class="lead">
+        <h2>In real web tasks empowerment tracks reward — except where it doesn't, and that is informative too</h2>
+        <ul>
+          <li>WebArena, across GPT-4o-mini, GPT-4o, o3 and Qwen2.5-32B agents: empowerment and reward move together in GitLab, Reddit and Shopping Admin.</li>
+          <li>It also flags pivotal moments: a valid login action carries <strong>0.268</strong> bits against <strong>−0.094</strong> for a failed one (n = 702 vs. 287, p &lt; 0.001).</li>
+          <li><strong>The honest limit:</strong> the relationship <em>inverts</em> in the Shopping domain, where the bottleneck is numeric reasoning rather than influence over the environment.</li>
+        </ul>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/eelma/fig7.png" alt="Reward against estimated empowerment for four WebArena domains"></div>
+        <figcaption>Fig. 7. Reward vs. estimated empowerment, per domain. In-figure correlations: r = 0.87 (GitLab), 0.72 (Reddit), 0.95 (Shopping Admin), −0.61 (Shopping).</figcaption>
+      </figure>
+      <div class="takeaway">Where empowerment fails to predict reward, it tells you the task was not about agency in the first place.</div>
+    </div>
+    <div class="foot"><span class="cite">Song, Gore &amp; Kleiman-Weiner, ICML 2026.</span><span></span></div>
+  </section>
+
+  <!-- ════════════════════ PILE 3 — BIO + AI ════════════════════ -->
+
+  <section class="slide s-pile" id="pile3" data-section="Bio + AI" data-pile="3">
+    <div class="pile-no">Pile 3 · Bio + AI</div>
+    <h2>Model the data, predict the intervention, run the experiment</h2>
+    <p class="question">The unit of modeling keeps growing: first the measurement, then the response to a perturbation, then the campaign that decides which experiment to run next.</p>
+    <div class="cards c3">
+      <a class="card" href="#methyl-1">
+        <div class="tags"><span class="chip venue">bioRxiv 2024</span><span class="chip role">Co-first author †</span></div>
+        <div class="ct">MethylGPT</div>
+        <div class="cd">A foundation model for the human methylome, pretrained on 154,063 samples.</div>
+        <div class="thumb"><img src="/assets/img/portfolio/methylgpt/fig4e_age_benchmark.png" alt=""></div>
+        <div class="cm">Measurement</div>
+      </a>
+      <a class="card" href="#vcc-1">
+        <div class="tags"><span class="chip venue">Virtual Cell Challenge 2026</span><span class="chip role">Team entry</span></div>
+        <div class="ct">3rd of 805 teams</div>
+        <div class="cd">Predict a cell line's response to 300 gene knockdowns without ever seeing it perturbed.</div>
+        <div class="thumb"><img src="/assets/img/portfolio/vcc2026/arc_winners_podium.png" alt=""></div>
+        <div class="cm">Response</div>
+      </a>
+      <a class="card" href="#trex-1">
+        <div class="tags"><span class="chip focus">Focus</span><span class="chip venue">ICLR 2027</span><span class="chip role">Co-author</span></div>
+        <div class="ct">T-REX</div>
+        <div class="cd">An LLM-agent controller that allocates a fixed GPU budget across protein-design models.</div>
+        <div class="thumb"><img src="/assets/img/portfolio/trex/fig1d_controller.png" alt=""></div>
+        <div class="cm">Campaign</div>
+      </a>
+    </div>
+    <p class="also"><strong>Related work not covered here:</strong> when LLMs help Bayesian optimization in molecular and protein design (NeurIPS 2025 AI4Science Workshop) · intrinsic dimension of protein foundation-model embeddings (NeurIPS 2025 AIDrugX Workshop) · <em>SPOT</em>, a benchmark for automated verification of scientific papers, where no frontier model exceeded 21% recall on 91 real errors.</p>
+    <div class="foot"><span class="cite"><sup>†</sup> denotes co-first authorship.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="methyl-1" data-section="Bio + AI" data-pile="3">
+    <div class="kicker"><span>MethylGPT · 1 of 3</span><span class="sp"></span><span class="chip venue">bioRxiv 2024</span><span class="chip role">Co-first author †</span></div>
+    <div class="cols wide-fig">
+      <div class="stack">
+        <h2 style="font-size:31px">Methylation analysis was stuck on linear models that treat CpG sites as independent</h2>
+        <ul>
+          <li>Epigenetic clocks are penalised linear regressions over a few hundred sites: no context between sites, and brittle when data is missing.</li>
+          <li>We pretrained a 12-layer transformer on the methylome instead: <strong>154,063</strong> human samples across 20+ tissues, <strong>49,156</strong> CpG sites, <strong>7.6B</strong> tokens.</li>
+          <li>Each token embeds a CpG identity plus its methylation value; training is 30%-masked reconstruction (held-out r = 0.929, MAE 0.074).</li>
+        </ul>
+        <div class="takeaway">Pretraining buys context: use the sites you measured to reason about the ones you did not.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/methylgpt/fig1a_crop.png" alt="MethylGPT data sources, pretraining objective and downstream task fan-out"></div>
+        <figcaption>Fig. 1a. Data, pretraining, and the downstream tasks the same pretrained model is fine-tuned for.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Ying<sup>†</sup>, Song<sup>†</sup>, Cui<sup>†</sup>, Zhang<sup>†</sup>, et al., bioRxiv (2024). <sup>†</sup> four co-first authors.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="methyl-2" data-section="Bio + AI" data-pile="3">
+    <div class="kicker"><span>MethylGPT · 2 of 3</span><span class="sp"></span><span class="chip venue">bioRxiv 2024</span><span class="chip role">Co-first author †</span></div>
+    <div class="rows">
+      <div class="lead">
+        <h2>It beats every published epigenetic clock — and it degrades gracefully when data goes missing</h2>
+        <ul>
+          <li>Biological-age prediction on 11,453 samples: median absolute error <strong>4.45 years</strong>, against ElasticNet 5.25, AltumAge 6.44, Horvath 6.23 and GrimAge 11.77.</li>
+          <li>Robustness is the part that matters in practice: with <strong>90%</strong> of sites missing, MethylGPT is still more accurate than ElasticNet is at 30% missing.</li>
+          <li>Real methylation arrays are full of holes, so a model that holds up under missingness is the one that is actually usable.</li>
+        </ul>
+      </div>
+      <div class="fig-pair">
+        <figure class="fig">
+          <div class="frame"><img src="/assets/img/portfolio/methylgpt/fig4e_age_benchmark.png" alt="Median absolute error of MethylGPT against six published epigenetic clocks"></div>
+          <figcaption>Fig. 4e. Median absolute error against published clocks, validation and test sets.</figcaption>
+        </figure>
+        <figure class="fig">
+          <div class="frame"><img src="/assets/img/portfolio/methylgpt/fig4f_missingness.png" alt="Error curves against increasing fraction of missing input sites"></div>
+          <figcaption>Fig. 4f. Error against the fraction of input sites missing.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="foot"><span class="cite">Ying<sup>†</sup>, Song<sup>†</sup>, Cui<sup>†</sup>, Zhang<sup>†</sup>, et al., bioRxiv (2024).</span><span></span></div>
+  </section>
+
+  <section class="slide" id="methyl-3" data-section="Bio + AI" data-pile="3">
+    <div class="kicker"><span>MethylGPT · 3 of 3</span><span class="sp"></span><span class="chip venue">bioRxiv 2024</span><span class="chip role">Co-first author †</span></div>
+    <div class="cols">
+      <div class="stack">
+        <h2 style="font-size:31px">The same pretrained model transfers to clinical outcomes — so it is a platform, not an age predictor</h2>
+        <ul>
+          <li>Fine-tuned on Generation Scotland (n = 18,859) to predict ten-year risk across 60 diseases in 8 categories, plus mortality.</li>
+          <li>AUC <strong>0.74</strong> on validation and <strong>0.72</strong> on test — from methylation alone, with one backbone and one fine-tuning recipe per outcome.</li>
+          <li>The argument is transfer: pretraining once on unlabelled methylomes pays off across tasks that each have far too little labelled data on their own.</li>
+        </ul>
+        <div class="takeaway">This is the first place I saw a biological foundation model earn its name — the pretraining, not the head, is what carried the result.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/methylgpt/fig6c_roc.png" alt="Receiver operating characteristic curves for ten-year disease risk prediction"></div>
+        <figcaption>Fig. 6c. Ten-year disease-risk prediction after fine-tuning.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Ying<sup>†</sup>, Song<sup>†</sup>, Cui<sup>†</sup>, Zhang<sup>†</sup>, et al., bioRxiv (2024).</span><span></span></div>
+  </section>
+
+  <section class="slide" id="vcc-1" data-section="Bio + AI" data-pile="3">
+    <div class="kicker"><span>Virtual Cell Challenge 2026 · 1 of 3</span><span class="sp"></span><span class="chip venue">Arc Institute</span><span class="chip role">Team entry</span></div>
+    <div class="cols wide-fig">
+      <div class="stack">
+        <h2 style="font-size:31px">Predict how a cell responds to a knockdown it has never been seen to receive</h2>
+        <ul>
+          <li>You are given only <em>unperturbed</em> control cells for each held-out cell line, then asked to predict the transcriptional response to <strong>300 CRISPRi knockdowns</strong>.</li>
+          <li>Held-out test lines: AC16, MOLM13, U-87MG. No perturbation training data exists for any of them.</li>
+          <li>Scored on six published metrics, each scaled so that <strong>0</strong> = simply predicting the cell-context mean and <strong>1</strong> = an independent experimental replicate.</li>
+        </ul>
+        <div class="takeaway">That scaling is the whole story: a score near 0.33 means a third of the way from "no information" to "rerun the experiment".</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/vcc2026/arc_evaluation_metrics.png" alt="The challenge's six evaluation metrics and how they are scaled between the context mean and a replicate"></div>
+        <figcaption>Image: Arc Institute, Virtual Cell Challenge 2026 wrap-up.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Arc Institute Virtual Cell Challenge 2026 · 5,441+ registrants, 1,469 teams, 805 final entries.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="vcc-2" data-section="Bio + AI" data-pile="3">
+    <div class="kicker"><span>Virtual Cell Challenge 2026 · 2 of 3</span><span class="sp"></span><span class="chip venue">Arc Institute</span><span class="chip role">Team entry</span></div>
+    <div class="cols">
+      <div class="stack">
+        <h2 style="font-size:31px">3rd of 805 final entries</h2>
+        <ul>
+          <li>Our three-person team at Xaira entered as X-Team; the final test score was <strong>0.3263</strong>, within 0.009 of second place.</li>
+          <li>Podium as published: BioInsight AI Lab / Illumina 0.4399, FlowState 0.3348, X-Team 0.3263.</li>
+          <li>Worth saying plainly: the best entry in the world covered under half the distance from the context mean to a replicate. The problem is not close to solved.</li>
+        </ul>
+        <div class="takeaway">A leaderboard is a useful instrument mostly for what it reveals about the gap that remains.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/vcc2026/arc_winners_podium.png" alt="Published final standings of the Virtual Cell Challenge 2026"></div>
+        <figcaption>Image: Arc Institute, Virtual Cell Challenge 2026 wrap-up.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Arc Institute Virtual Cell Challenge 2026 results.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="vcc-3" data-section="Bio + AI" data-pile="3">
+    <div class="kicker"><span>Virtual Cell Challenge 2026 · 3 of 3</span><span class="sp"></span><span class="chip venue">Arc Institute</span><span class="chip role">Team entry</span></div>
+    <div class="cols wide-fig">
+      <div class="stack">
+        <h2 style="font-size:31px">What the problem actually demanded</h2>
+        <ul>
+          <li><strong>Transfer, not fitting.</strong> The scoring set is a cell type the model never trained on, so the question is which assumptions survive the move between cell types.</li>
+          <li>The entry was built around that constraint rather than around model capacity.</li>
+          <li class="small">Method details are the team's and the host's to publish — see Arc Institute's write-up.</li>
+        </ul>
+        <div class="takeaway">Ranking well here was about the transfer assumption, not the size of the model.</div>
+      </div>
+      <div class="ph">
+        <div class="ph-tag">Figure to add</div>
+        <div class="ph-what">Schematic: control cells → transfer model → predicted perturbation response</div>
+        <div class="ph-why">No public figure exists for this. Draw it from public sources only, or clear one internally before adding it here.</div>
+      </div>
+    </div>
+    <div class="foot"><span class="cite">Arc Institute Virtual Cell Challenge 2026.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="trex-1" data-section="Bio + AI" data-pile="3">
+    <div class="kicker"><span>T-REX · 1 of 3</span><span class="sp"></span><span class="chip focus">Focus</span><span class="chip venue">ICLR 2027</span><span class="chip role">Co-author</span></div>
+    <div class="cols wide-fig">
+      <div class="stack">
+        <h2 style="font-size:31px">With a dozen good design models and a fixed GPU budget, the hard problem is deciding what to run next</h2>
+        <ul>
+          <li>A binder-design campaign is an online allocation problem over jobs: generators (Complexa, BindCraft, BoltzGen), redesign, and structural evaluation.</li>
+          <li>Fixed budget: 3 H100 workers, <strong>144 GPU-hours</strong>, 48 hours of wall clock.</li>
+          <li>Designs qualify on structural criteria, and hits are counted as structural clusters — so "more hits" means <em>structurally distinct</em> binders, not duplicates.</li>
+        </ul>
+        <div class="takeaway">Once the models are good enough, research throughput is a scheduling problem.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/trex/fig1a_problem_setup.png" alt="Binder design campaign setup and the structural criteria a design must meet to qualify"></div>
+        <figcaption>Fig. 1a. Campaign setup and qualification criteria, as published.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Jeon, Song, Kim &amp; Zhong, ICLR 2027. bioRxiv 10.64898/2026.09.22.753604 · github.com/ml-struct-bio/T-REX</span><span></span></div>
+  </section>
+
+  <section class="slide" id="trex-2" data-section="Bio + AI" data-pile="3">
+    <div class="kicker"><span>T-REX · 2 of 3</span><span class="sp"></span><span class="chip venue">ICLR 2027</span><span class="chip role">Co-author</span></div>
+    <div class="rows">
+      <div class="lead">
+        <h2>More structurally distinct binders per GPU-hour, on every one of seven targets</h2>
+        <ul>
+          <li><strong>2.29× geometric-mean hit throughput</strong> over the strongest per-target comparator, after clustering designs at 70% sequence identity (range 1.10×–6.22× across seven targets, all at a matched 144 GPU-h).</li>
+          <li>1,461 structurally unique hits across CD45, BetV1, CbAgo, HER2-AAV, SC2RBD, PDL1 and IL7RA.</li>
+          <li>The advantage survives post-hoc structural filters, and holds across replicate campaigns on three of the targets.</li>
+        </ul>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/trex/fig2a_cumulative_su_7targets.png" alt="Cumulative structurally unique hits against GPU-hours for seven targets, T-REX above all baselines"></div>
+        <figcaption>Fig. 2a. Cumulative structurally unique hits vs. GPU-hours, per target.</figcaption>
+      </figure>
+      <div class="takeaway">Matched budget, same generators, same evaluator — the only difference is who decides what runs next.</div>
+    </div>
+    <div class="foot"><span class="cite">Jeon, Song, Kim &amp; Zhong, ICLR 2027.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="trex-3" data-section="Bio + AI" data-pile="3">
+    <div class="kicker"><span>T-REX · 3 of 3</span><span class="sp"></span><span class="chip venue">ICLR 2027</span><span class="chip role">Co-author</span></div>
+    <div class="cols">
+      <div class="stack">
+        <h2 style="font-size:31px">The gain is a policy, not a prompt</h2>
+        <ul>
+          <li>Allocation shifts with campaign state: <strong>Explore</strong> takes 74% of job starts under low evidence, <strong>eXploit</strong> 82% when the campaign is productive but duplicating, <strong>Rescue</strong> 51% when it has stalled.</li>
+          <li>Ablating Rescue is what costs recovery: the median GPU-hours to the next unique hit rises from <strong>1.77 to 5.04</strong> out of a stall (n = 26 stall events).</li>
+          <li>Reliability matters for a claim like this: a deterministic controller validates and schedules every action — the LLMs never launch a job — and 7 of 3,125 model calls (0.22%) failed structured-output validation.</li>
+        </ul>
+        <div class="takeaway">The agent is not being clever in language; it is making a scheduling decision that measurably changes the outcome.</div>
+      </div>
+      <figure class="fig">
+        <div class="frame"><img src="/assets/img/portfolio/trex/fig4a_allocation_by_state.png" alt="Distribution of allocation priorities conditioned on the state of the campaign"></div>
+        <figcaption>Fig. 4a. Which priority is chosen, conditioned on campaign state.</figcaption>
+      </figure>
+    </div>
+    <div class="foot"><span class="cite">Jeon, Song, Kim &amp; Zhong, ICLR 2027. Related: my own line of work on <a href="/autoresearch-denovo.html">agent-driven de novo design optimization</a>.</span><span></span></div>
+  </section>
+
+  <!-- ════════════════════ CLOSE ════════════════════ -->
+
+  <section class="slide" id="close-map" data-section="Close" data-pile="0">
+    <div class="kicker"><span>Where this leaves things</span></div>
+    <h2>Three questions, with answers</h2>
+    <div class="map">
+      <a class="col" href="#pile1" style="--c: var(--pile-1)">
+        <div class="n">Microbial systems</div>
+        <div class="t">Interaction strength is the knob</div>
+        <div class="q">Communities behave as cohesive units — but only within a window of interaction strength, which is why the literature kept disagreeing.</div>
+        <div class="items"><b>Nature Ecol Evol 2026</b> · first author</div>
+      </a>
+      <a class="col" href="#pile2" style="--c: var(--pile-2)">
+        <div class="n">LLM foundations</div>
+        <div class="t">Measure before you claim</div>
+        <div class="q">A scaling disagreement was bookkeeping; task representations emerge measurably; and an agent's capability can be estimated without writing its goals.</div>
+        <div class="items"><b>TMLR 2024</b> · <b>ICML 2025 Spotlight</b> · <b>NeurIPS 2026</b> · <b>ICML 2026</b></div>
+      </a>
+      <a class="col" href="#pile3" style="--c: var(--pile-3)">
+        <div class="n">Bio + AI</div>
+        <div class="t">Agents can run the campaign</div>
+        <div class="q">Pretraining transfers across biological tasks, transfer assumptions decide perturbation prediction, and an agent allocating a fixed budget beats a fixed strategy.</div>
+        <div class="items"><b>bioRxiv 2024</b> · <b>VCC 2026, 3rd of 805</b> · <b>ICLR 2027</b></div>
+      </a>
+    </div>
+    <div class="foot"><span class="cite">Click any column to go back to that pile.</span><span></span></div>
+  </section>
+
+  <section class="slide" id="next" data-section="Close" data-pile="0">
+    <div class="kicker"><span>Directions</span></div>
+    <div class="body">
+      <h2 style="max-width:1020px">Where I would like to take this next</h2>
+      <div class="cards c3" style="flex:0 0 auto">
+        <div class="card">
+          <div class="ct">Multi-agent systems that are trained, not prompted</div>
+          <div class="cd">T-REX works because a policy adapts to campaign state. The next step is learning that policy jointly with the models it schedules, rather than hand-specifying it.</div>
+        </div>
+        <div class="card">
+          <div class="ct">Evaluation that does not need hand-written goals</div>
+          <div class="cd">Empowerment gives a capability signal from logs alone. I want it to become a practical instrument for oversight of deployed agents, including where it fails.</div>
+        </div>
+        <div class="card">
+          <div class="ct">Stability as a lens on agentic systems</div>
+          <div class="cd">Interacting ecosystems lose global stability at strong coupling. Multi-agent systems are interacting ecosystems; the same question should have an answer there.</div>
+        </div>
+      </div>
+      <div class="takeaway" style="margin-top:22px">
+        <a href="/">jinyeop3110.github.io</a> · <a href="/publications/">Publications</a> · <a href="/cv/">CV</a> · <a href="https://scholar.google.com/citations?user=CIfZvqcAAAAJ">Google Scholar</a> · <a href="https://github.com/jinyeop3110">GitHub</a>
+      </div>
+    </div>
+    <div class="foot"><span class="cite">Views are my own.</span><span></span></div>
+  </section>
+
+  </div><!-- /stage -->
+
+  <button class="navzone prev" aria-label="Previous slide"></button>
+  <button class="navzone next" aria-label="Next slide"></button>
+</div><!-- /viewport -->
+
+<script src="/assets/js/portfolio-deck.js"></script>
+</body>
+</html>

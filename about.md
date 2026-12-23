@@ -39,10 +39,6 @@ I work on the Science of AI and AI for Science. My recent work studies neural sc
     <span class="pub-meta">Qiyao Liang, <strong>Jinyeop Song</strong>, Yizhou Liu, Jeff Gore, Ila R. Fiete, Risto Miikkulainen, Xin Qiu. ICLR 2027 / <a href="https://arxiv.org/abs/2602.00170">Paper</a></span>
   </li>
   <li>
-    <span class="pub-title">Efficient and Transferable Agentic Knowledge Graph RAG via Reinforcement Learning.</span>
-    <span class="pub-meta">J. Lin, S. Liu, <strong>Jinyeop Song</strong>, et al. NeurIPS 2026 / <a href="/assets/pdf/KG_R1_2026.pdf">PDF</a></span>
-  </li>
-  <li>
     <span class="pub-title">Agentic Campaign Control for High-Throughput de novo Binder Design.</span>
     <span class="pub-meta">M. Jeon, <strong>Jinyeop Song</strong>, J. Kim, E. D. Zhong. ICLR 2027</span>
   </li>
@@ -53,10 +49,6 @@ I work on the Science of AI and AI for Science. My recent work studies neural sc
   <li>
     <span class="pub-title">Reconciling Kaplan and Chinchilla Scaling Laws.</span>
     <span class="pub-meta">Tim Pearce, <strong>Jinyeop Song</strong>. TMLR 2024 / <a href="https://arxiv.org/abs/2406.12907">Paper</a></span>
-  </li>
-  <li>
-    <span class="pub-title">MethylGPT: a foundation model for the DNA methylome.</span>
-    <span class="pub-meta">Kejun Ying<sup>†</sup>, <strong>Jinyeop Song</strong><sup>†</sup>, Haotian Cui<sup>†</sup>, et al. bioRxiv 2024 / <a href="https://www.biorxiv.org/content/10.1101/2024.10.30.621013v2">Paper</a></span>
   </li>
   <li>
     <span class="pub-title">Interspecies Interactions Drive Community-Level Selection in Microbial Coalescence.</span>
@@ -76,31 +68,8 @@ I work on the Science of AI and AI for Science. My recent work studies neural sc
   <li><strong>Undergraduate Research Assistant</strong>, KAIST — Daejeon, Korea (2014 – 2020)</li>
 </ul>
 
-## Teaching and service
-
-<ul class="plain-list">
-  <li>Organizer, AI Journal Club, MIT (2024 – 2025)</li>
-  <li>Teaching Assistant, "Complex Systems Biology", MIT (2023)</li>
-  <li>Freshmen Tutoring Program, KAIST (2015 – 2018)</li>
-</ul>
-
 ## Awards and honors
 
-<ul class="plain-list">
-  <li>MATS Scholarship, 2025</li>
-  <li>Mokam Research Scholarship, 2023</li>
-  <li>Korean Physical Society Best Oral Presentation Award, 2020</li>
-  <li>Asan Foundation Biomedical Science Scholarship, 2021-2025</li>
-  <li>Excellent Graduate of KAIST, 2020</li>
-  <li>KAIST Presidential Fellowship (KPF), 2016</li>
-  <li>Korea Presidential Science Scholarship, 2014-2020</li>
-</ul>
-
-## Projects
-
-<ul class="plain-list">
-  <li><a href="/protein-llm.html">Protein LLM</a>: adapting open-source LLMs to protein modality via post-training.</li>
-  <li><a href="/autoresearch-denovo.html">Autoresearch De Novo</a>: LLM agents for inference-time protein design optimization.</li>
-</ul>
+<p>MATS Scholarship (2025), Mokam Research Scholarship (2023), Asan Foundation Biomedical Science Scholarship (2021–2025), Korean Physical Society Best Oral Presentation Award (2020), Excellent Graduate of KAIST (2020), KAIST Presidential Fellowship (2016), Korea Presidential Science Scholarship (2014–2020).</p>
 
 <p class="note">See <a href="/publications/">publications</a> for a fuller list.</p>
